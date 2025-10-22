@@ -1,0 +1,15 @@
+a{
+  text-decoration: none;
+}
+
+
+img{
+  padding: .3rem;
+  box-shadow: 2px 3px 4px gray;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.navbar-container {
+  width: 100%;
+}

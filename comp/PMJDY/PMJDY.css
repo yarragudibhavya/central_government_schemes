@@ -1,0 +1,46 @@
+/* PMJDY Page Styling */
+.pmjdy-container {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 0 20px;
+}
+
+.main-content {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.content-area {
+  flex: 1;
+  padding: 20px;
+}
+
+.header h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-top: 20px;
+}
+
+/* Image Scroll */
+.image-scroll-container {
+  overflow-x: scroll;
+  white-space: nowrap;
+}
+
+.image-scroll-wrapper img {
+  width: 100%;
+  height: auto;
+  margin-right: 10px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .content-area {
+    margin-left: 0;
+  }
+}

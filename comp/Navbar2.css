@@ -1,0 +1,119 @@
+/* General Navbar Styling */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  background:#043e71 !important;
+
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo Styling */
+.navbar-logo img {
+  height: 100px;
+  mix-blend-mode: screen;
+
+}
+
+.navbar-logo.left {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.navbar-logo.right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Centered Title and Navigation */
+.navbar-title {
+  text-align: center;
+  flex-grow: 1;
+}
+
+.navbar-title h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+
+
+/* Navigation Items Styling - Column Layout Below Title */
+.nav-items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px; /* Space between title and links */
+}
+
+.nav_items_row{
+  background:#043e71 !important;
+
+  display: flex;
+  align-items: center;
+  margin-top: 10px; 
+}
+
+.nav-items nav  a {
+  box-shadow: 10px 0px 40px rgba(242, 238, 238,0.2);
+  border: 1px solid rgb(188, 187, 187);
+
+margin-left: 1rem;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-items nav a:hover {
+  color: #000;
+  background: #fff;
+}
+
+/* Hamburger Menu Styling (Mobile view) */
+.hamburger-menu {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hamburger-menu .bar {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 3px;
+}
+.nav_items_row {
+  background: #000;
+}
+
+/* Mobile & Tablet View */
+@media (max-width: 768px) {
+  .nav-items {
+    display: none; /* Hide nav items on small screens */
+  }
+
+  .nav-items.open {
+    display: flex; /* Display nav items when the menu is open */
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background-color: #fff;
+    width: 200px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-items.open a {
+    padding: 10px;
+    text-align: center;
+  }
+
+  .hamburger-menu {
+    display: flex;
+  }
+}
